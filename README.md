@@ -15,6 +15,10 @@ Built an event-driven AWS supply chain data platform capable of
 transforming raw operational data into analytics-ready Gold datasets.
 Visualized the data into Power BI report.
 
+### Project Demo
+
+![Demonstration Video](docs/VideoDemonstration.mp4)
+
 ### Report
 
 #### Executive Overview
