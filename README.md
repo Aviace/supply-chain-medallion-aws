@@ -17,7 +17,7 @@ Visualized the data into Power BI report.
 
 ### Project Demo
 
-![Demonstration Video](docs/Video_Demonstration.mp4)
+[![Project Demo on YouTube](https://img.youtube.com/vi/IuPLPoV-VcY/hqdefault.jpg)](https://youtu.be/IuPLPoV-VcY)
 
 ### Report
 
